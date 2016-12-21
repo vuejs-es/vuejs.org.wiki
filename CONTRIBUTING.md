@@ -6,9 +6,9 @@
 
 ## Términos no traducibles
 
-Los siguientes términos no se debería de traducir, pero sí marcarlos con cursiva. Ej: `El estado del *store*`.
+Los siguientes términos no se deberían de traducir, pero sí ser marcados en cursiva. Ej: "El estado del *store*".
 
-- Store (usado principalmente en Vuex)
+- Store (Término usado principalmente en Vuex)
 
 ## Términos traducibles
 
