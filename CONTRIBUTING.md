@@ -9,6 +9,7 @@
 Los siguientes términos no se deberían de traducir, pero sí ser marcados en cursiva. Ej: "El estado del *store*".
 
 - Store (Término usado principalmente en Vuex)
+- Watcher (Termino usado a las expresiones definidas en opción `watch` de la instancia Vue)
 
 ## Términos traducibles
 
@@ -20,7 +21,3 @@ Los siguientes términos sí se deberían de traducir siempre.
 - **Render** - Renderizado
 - **Handler** - Manejador
 - **e.g** - p. ej.
-
-Los siguientes términos sí se deberían de traducir pero al menos una vez mostrar el término original. Ej. `...durante el renderizado y la observación (watcher) del componente.`
-
-- **Watcher** - Observación
