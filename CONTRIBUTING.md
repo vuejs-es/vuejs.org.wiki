@@ -1,8 +1,6 @@
-# CONTRIBUTING
-
 ## Pautas generales
 
-- Leer el comentario de @llops
+- Añadir partes del comentario de @llops (TODO)
 - Emplear la 3ª persona del presente subjuntivo. `Inicie la...` en vez de `Inicia la...`
 - No traducir el source code usado en los ejemplos pero sí sus comentarios
 
