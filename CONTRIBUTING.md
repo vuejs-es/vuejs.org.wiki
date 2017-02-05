@@ -10,6 +10,9 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 
 - Store (Término usado principalmente en Vuex)
 - Watcher (Termino usado a las expresiones definidas en opción `watch` de la instancia Vue)
+- runtime-only
+- frontend
+- lint-on-save
 
 ## Términos traducibles
 
