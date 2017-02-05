@@ -21,3 +21,6 @@ Los siguientes términos sí se deberían de traducir siempre.
 - **Render** - Renderizado
 - **Handler** - Manejador
 - **e.g** - p. ej.
+- **Build**
+ - **Verbo** - etapa de construcción. Ej. `during the build step` => `durante la etapa de construcción`
+ - **Sustantivo** - versión. Ej. `standalone build` => `versión independiente`
