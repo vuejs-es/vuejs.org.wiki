@@ -28,3 +28,7 @@ Los siguientes términos sí se deberían de traducir siempre.
  - **Verbo** - etapa de construcción. Ej. `during the build step` => `durante la etapa de construcción`
  - **Sustantivo** - versión. Ej. `standalone build` => `versión independiente`
 - **Single File Components** - Componentes de un solo archivo
+
+## Metadatos
+
+De los metadatos se deben traducir únicamente los datos visibles, como por ejemplo el `title`.
