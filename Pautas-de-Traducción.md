@@ -13,6 +13,7 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 - runtime-only
 - frontend
 - lint-on-save
+- setters/getters
 
 ## Términos traducibles
 
