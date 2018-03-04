@@ -19,6 +19,7 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 - [truthiness](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsiness](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)
 - callback
 - mixin/s
+- hook functions
 
 ## Términos traducibles
 
