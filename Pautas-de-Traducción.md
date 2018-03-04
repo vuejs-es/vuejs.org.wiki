@@ -20,6 +20,7 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 - callback
 - mixin/s
 - hook functions
+- plugin/s
 
 ## Términos traducibles
 
