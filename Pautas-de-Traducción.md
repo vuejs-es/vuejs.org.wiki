@@ -21,6 +21,7 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 - mixin/s
 - hook functions
 - plugin/s
+- API
 
 ## Términos traducibles
 
@@ -37,7 +38,7 @@ Los siguientes términos sí se deberían de traducir siempre.
  - **Sustantivo** - versión. Ej. `standalone build` => `versión independiente`
 - **Single File Components** - Componentes de un solo archivo
 - **merge** - fusionar
-
+- **Test Runner** - Ejecutor de Pruebas
 ## Metadatos
 
 De los metadatos se deben traducir únicamente los datos visibles, como por ejemplo el `title`.
