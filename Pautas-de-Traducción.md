@@ -3,7 +3,7 @@
 ## Indice
 * [Pautas generales](#pautas-generales)
 * [Términos no traducibles](#términos-no-traducibles)
-* [## Términos traducibles](#términos-traducibles)
+* [Términos traducibles](#términos-traducibles)
 * [Metadatos](#Metadatos)
 
 
