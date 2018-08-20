@@ -1,3 +1,12 @@
+# Pautas de traducción
+
+## Indice
+* [Pautas generales](#pautas-generales)
+* [Términos no traducibles](#términos-no-traducibles)
+* [## Términos traducibles](#términos-traducibles)
+* [Metadatos](#Metadatos)
+
+
 ## Pautas generales
 
 - Añadir partes del comentario de @llops (TODO)
@@ -27,18 +36,19 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 
 Los siguientes términos sí se deberían de traducir siempre.
 
-- **To merge** - Fusionar
+- **to merge** - Fusionar
 - **Throw error** - Lanzar un error / Genera un error
-- **To handle** - Manejar
-- **Render** - Renderizado
+- **to handle** - Manejar
+- **Render** - Renderizado(gráficos) / traducir o interpretar
+- **Bindings / Data-Bindings** - Enlaces a datos
+- **to bind** - Enlazar
 - **Handler** - Manejador
 - **e.g** - p. ej.
 - **Build**
- - **Verbo** - etapa de construcción. Ej. `during the build step` => `durante la etapa de construcción`
- - **Sustantivo** - versión. Ej. `standalone build` => `versión independiente`
+  - **Verbo** - Etapa de construcción. Ej. `during the build step` => `durante la etapa de construcción`
+  - **Sustantivo** - Versión. Ej. `standalone build` => `versión independiente`
 - **Single File Components** - Componentes de un solo archivo
-- **merge** - fusionar
 - **Test Runner** - Ejecutor de Pruebas
 ## Metadatos
 
-De los metadatos se deben traducir únicamente los datos visibles, como por ejemplo el `title`.
+De los metadatos se deben traducir únicamente los datos visibles, como por ejemplo el título (`title`).
