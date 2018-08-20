@@ -31,6 +31,7 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 - hook functions
 - plugin/s
 - API
+- hook/webhook
 
 ## Términos traducibles
 
