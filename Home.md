@@ -4,13 +4,13 @@
 * [Términos traducibles](#términos-traducibles)
 * [Metadatos](#Metadatos)
 
-
 ## Pautas generales
 
 - Añadir partes del comentario de @llops (TODO)
 - Emplear la 3ª persona del presente subjuntivo. `Inicie la...` en vez de `Inicia la...`
 - No traducir el source code usado en los ejemplos pero sí sus comentarios
-- Los títulos cmabiarlos a todo mínuscula menos la primera palabra y nombres. Ej `El título` o `El título de Vue` 
+- Los títulos cambiarlos a todo mínuscula menos la primera palabra y nombres. Ej `El título` o `El título de Vue`
+- Los ALT de los enlaces traducirlos y para los enlaces externos usar alternativas en Español si los hubiera.
 
 ## Términos no traducibles
 
