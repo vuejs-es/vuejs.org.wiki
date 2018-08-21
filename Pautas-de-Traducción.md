@@ -42,7 +42,7 @@ Los siguientes términos sí se deberían de traducir siempre.
 - **Throw error** - Lanzar un error / Genera un error
 - **to handle** - Manejar
 - **Render** - Renderizado(gráficos) / traducir o interpretar
-- **Bindings / Data-Bindings** - Enlaces a datos
+- **Bindings / Data-Bindings** - Vinculación de datos (vinculado, vincular)
 - **to bind** - Enlazar
 - **Handler** - Manejador
 - **e.g** - p. ej.
