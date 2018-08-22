@@ -23,10 +23,10 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 - lint-on-save
 - setters/getters
 - array
-- [truthiness](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsiness](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)
+- [truthiness](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsiness](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)/truthy/falsy
 - callback
 - mixin/s
-- hook functions
+- hook functions - funciónes hook
 - plugin/s
 - API
 - Hook
