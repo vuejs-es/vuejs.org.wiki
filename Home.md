@@ -38,7 +38,8 @@ Los siguientes términos sí se deberían de traducir siempre.
 
 - **to merge** - Fusionar
 - **Throw error** - Lanzar un error / Genera un error
-- **to handle** - Manejar
+- **to handle** - controlar
+- **Event handler** - controlador de eventos
 - **Render** - Renderizado(gráficos) / traducir o interpretar
 - **Bindings / Data-Bindings** - Vinculación de datos (vinculado, vincular)
 - **to bind** - Enlazar
