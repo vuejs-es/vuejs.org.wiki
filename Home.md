@@ -31,6 +31,7 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 - API
 - Hook
 - Webhook
+- Unit-test
 
 ## Términos traducibles
 
