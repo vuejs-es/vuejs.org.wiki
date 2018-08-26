@@ -37,20 +37,22 @@ Los siguientes términos no se deberían de traducir, pero sí ser marcados en c
 
 Los siguientes términos sí se deberían de traducir siempre.
 
-- **to merge** - Fusionar
-- **Throw error** - Lanzar un error / Genera un error
-- **to handle** - controlar
-- **Event handler** - controlador de eventos
-- **Render** - Renderizado(gráficos) / traducir o interpretar
 - **Bindings / Data-Bindings** - Vinculación de datos (vinculado, vincular)
-- **to bind** - Enlazar
-- **Handler** - Manejador
-- **e.g** - p. ej.
 - **Build**
   - **Verbo** - Etapa de construcción. Ej. `during the build step` => `durante la etapa de construcción`
   - **Sustantivo** - Versión. Ej. `standalone build` => `versión independiente`
+- **Built-In** - Nativas
+- **e.g** - p. ej.
+- **Event handler** - controlador de eventos
+- **Handler** - Manejador
+- **Render** - Renderizado(gráficos) / traducir o interpretar
 - **Single File Components** - Componentes de un solo archivo
 - **Test Runner** - Ejecutor de Pruebas
+- **Throw error** - Lanzar un error / Genera un error
+- **to bind** - Enlazar
+- **to handle** - controlar
+- **to merge** - Fusionar
+
 ## Metadatos
 
 De los metadatos se deben traducir únicamente los datos visibles, como por ejemplo el título (`title`).
