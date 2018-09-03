@@ -46,6 +46,7 @@ Los siguientes términos sí se deberían de traducir siempre.
 - **Event handler** - controlador de eventos
 - **Handler** - Manejador
 - **Render** - Renderizado(gráficos) / traducir o interpretar
+- **Rendering** - Renderización
 - **Single File Components** - Componentes de un solo archivo
 - **Test Runner** - Ejecutor de Pruebas
 - **Throw error** - Lanzar un error / Genera un error
