@@ -16,22 +16,23 @@
 
 Los siguientes términos no se deberían de traducir, pero sí ser marcados en cursiva. Ej: "El estado del *store*".
 
-- Store (Término usado principalmente en Vuex)
-- Watcher (Termino usado a las expresiones definidas en opción `watch` de la instancia Vue)
-- runtime-only
-- frontend
-- lint-on-save
-- setters/getters
-- array
-- [truthiness](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsiness](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)/truthy/falsy
-- callback
-- mixin/s
-- hook functions - funciónes hook
-- plugin/s
-- API
-- Hook
-- Webhook
-- Unit-test
+* API
+* array
+* callback
+* frontend
+* Hook
+* hook functions - funciónes hook
+* lint-on-save
+* mixin/s
+* plugin/s
+* runtime-only
+* setters/getters
+* Store (Término usado principalmente en Vuex)
+* [truthiness](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsiness](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)/truthy/falsy
+* Unit-test
+* Watcher (Termino usado a las expresiones definidas en opción `watch` de la instancia Vue)
+* Webhook
+
 
 ## Términos traducibles
 
@@ -53,6 +54,7 @@ Los siguientes términos sí se deberían de traducir siempre.
 - **to bind** - Enlazar
 - **to handle** - controlar
 - **to merge** - Fusionar
+
 
 ## Metadatos
 
